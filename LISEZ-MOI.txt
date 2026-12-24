@@ -1,0 +1,13 @@
+LE GRIMOIRE ALTERED - appli installable (PWA)
+
+1. Mettre ces fichiers sur un hébergement HTTPS, par exemple GitHub Pages :
+   - créer un dépôt, y envoyer TOUS les fichiers de ce dossier (index.html, sw.js, manifest.webmanifest, icon-*.png)
+   - Settings > Pages > Deploy from a branch > main / racine
+2. Ouvrir l'adresse https://TON-NOM.github.io/TON-DEPOT/ sur le téléphone ou la tablette.
+3. Android (Chrome) : menu ⋮ > Installer l'application.
+   iPhone/iPad (Safari) : Partager > Sur l'écran d'accueil.
+4. L'appli s'ouvre en plein écran. Le site marche hors ligne ; les images de cartes déjà vues sont gardées en cache.
+
+Cette version est VIERGE : aucune carte ni deck au départ. Chaque joueur importe sa sauvegarde (bouton Importer / exporter, fichier JSON).
+Les données sont enregistrées dans le navigateur de chaque appareil : exporte/importe ton JSON pour les passer d'un appareil à l'autre.
+Outil de fan non officiel : les visuels des cartes appartiennent à leurs auteurs, ne pas diffuser publiquement.
