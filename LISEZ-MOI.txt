@@ -11,3 +11,9 @@ LE GRIMOIRE ALTERED - appli installable (PWA)
 Cette version est VIERGE : aucune carte ni deck au départ. Chaque joueur importe sa sauvegarde (bouton Importer / exporter, fichier JSON).
 Les données sont enregistrées dans le navigateur de chaque appareil : exporte/importe ton JSON pour les passer d'un appareil à l'autre.
 Outil de fan non officiel : les visuels des cartes appartiennent à leurs auteurs, ne pas diffuser publiquement.
+
+MISE A JOUR : après avoir envoyé les nouveaux fichiers sur GitHub, attends ~1 minute (Pages se reconstruit), puis ouvre l'appli et FERME-la complètement, puis rouvre-la. Depuis la version "grimoire-v2" de sw.js, elle se met à jour toute seule à chaque ouverture avec du réseau.
+IMPORTANT : envoie aussi sw.js (le numéro de version V doit changer pour forcer la mise à jour sur les anciennes installations).
+
+COMPTE EN LIGNE (Firebase) : bouton "Se connecter" sur l'accueil. Ne marche que depuis l'adresse https://...github.io (pas en ouvrant le fichier directement).
+Dans la console Firebase : Authentication > Paramètres > Domaines autorisés = ton-nom.github.io ; Google et E-mail/Mot de passe activés ; règles Firestore publiées.
